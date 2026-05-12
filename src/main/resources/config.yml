@@ -1,0 +1,62 @@
+menu:
+  title: "&8&lMENU &8| Player Time"
+  day:
+    item: PLAYER_HEAD
+    value: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTFkOWJkNTM2YmNhZjAxYjFhYWYzYjY3N2EwYTJjMTQyNmZhMjEyMGE3YzNjZmY5MDBmODQyNDJjYjUyMTg4ZCJ9fX0=" #Only for heads
+    name: "&e&lSET &fDay"
+    lore:
+      - "&8(&e☄&8) Moment of the day"
+      - " "
+      - "&7Set your time to &eday&7."
+  night:
+    item: black_candle
+    value: "" # Only for heads
+    name: "&1&lSET &fNight"
+    lore:
+      - "&8(&1☄&8) Moment of the day"
+      - " "
+      - "&7Set your time to &1night&7."
+  noon:
+    item: CLOCK
+    value: "" # Only for heads
+    name: "&6&lSET &fNoon"
+    lore:
+      - "&8(&6☄&8) Moment of the day"
+      - " "
+      - "&7Set your time to &6noon&7."
+
+  midnight:
+    item: RESPawn_ANCHOR
+    value: "" # Only for heads
+    name: "&5&lSET &fMidnight"
+    lore:
+      - "&8(&5☄&8) Moment of the day"
+      - " "
+      - "&7Set your time to &5midnight&7."
+
+  sunrise:
+    item: ORANGE_DYE
+    value: "" # Only for heads
+    name: "&e&lSET &fSunrise"
+    lore:
+      - "&8(&e☄&8) Moment of the day"
+      - " "
+      - "&7Set your time to &esunrise&7."
+
+  sunset:
+    item: RED_GLAZED_TERRACOTTA
+    value: "" # Only for heads
+    name: "&c&lSET &fSunset"
+    lore:
+      - "&8(&c☄&8) Moment of the day"
+      - " "
+      - "&7Set your time to &csunset&7."
+
+  reset:
+    item: BARRIER
+    value: "" # Only for heads
+    name: "&c&lRESET"
+    lore:
+      - "&8(&c✖&8) Restore default"
+      - " "
+      - "&7Reset your time to the server default."

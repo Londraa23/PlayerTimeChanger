@@ -1,0 +1,12 @@
+name: PlayerTimeChanger
+version: '1.0-SNAPSHOT'
+main: pablo.playerTimeChanger.PlayerTimeChanger
+api-version: '1.21'
+load: STARTUP
+authors: [ PabloEstevez ]
+description: My very first plugin
+website: https://pabloestevez.dev
+commands:
+  playertime:
+    description: Opens a menu to change player's time
+    aliases: playertime

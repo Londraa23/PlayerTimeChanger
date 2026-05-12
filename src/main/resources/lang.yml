@@ -1,0 +1,9 @@
+not_player: "&c❌ &7This command can only be executed by players."
+playertime:
+  prefix: "&6&lPLAYERTIME "
+  day: "&7Your time was set to &eday&7."
+  night: "&7Your time was set to &8night&7."
+  noon: "&7Your time was set to &6noon&7."
+  midnight: "&7Your time was set to &5midnight&7."
+  sunrise: "&7Your time was set to &esunrise&7."
+  sunset: "&7Your time was set to &csunset&7."
